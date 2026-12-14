@@ -1,16 +1,25 @@
-# Harivonjy Rica
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Harivonjy Rica — Certified Zoho Consultant & Software Architect" src="./assets/banner-light.svg" width="100%" />
+</picture>
 
-Software developer and Certified Zoho Consultant based in Madagascar.
+<br />
 
-I work independently with clients, with Zoho at the center of my work alongside software engineering. Through [MiiCaLabs](https://github.com/MiiCaLabs) , I test ideas and develop projects that can grow into production software.
+### How I work in 2026
 
-## What I work with
+Writing code is no longer the bottleneck — **architecture, business alignment, and production reliability** are.
 
- - **Zoho:** CRM, Desk, Catalyst, Creator, Flow, Sigma, Deluge, extensions, and integrations
- - **Software:** TypeScript, Rust, React, Svelte, Node.js, Tauri, and PostgreSQL
- - **Focus areas:** business automation, data quality, offline-first applications, and AI-assisted workflows with human review
+I partner with **business owners, agencies, and engineering teams** as a Certified Zoho Consultant and Software Engineer based in Madagascar (`UTC+3`, full overlap with Europe & MEA). I combine deep business-system experience with agentic AI workflows and strict human review to ship durable software faster, without compromising data quality.
 
-## Contact
+### Core Foundations
+Technologies are tools, not the end goal — but deep mastery matters when systems hit production edge cases. My daily craft is anchored in:
 
- - [LinkedIn](https://www.linkedin.com/in/mampionona-tinasoa-rica-harivonjy-b27b36285/)
- - [GitHub](https://github.com/h-rica)
+* **Business Systems & Automation:** Zoho ecosystem (CRM, Desk, Catalyst, Creator, Flow, Sigma, Deluge) & custom API integrations.
+* **Software & Cross-Platform:** TypeScript, React & Node.js ecosystem, Rust, Tauri, and PostgreSQL — with a strong focus on offline-first reliability.
+* **Agentic Workflows:** Structuring reliable AI-assisted engineering and operational workflows (see [MiicaLabs/miica-skills](https://github.com/MiicaLabs/miica-skills)).
+
+### Work with me
+Independent consultant & founder at [MiicaLabs](https://github.com/MiicaLabs) · Available for direct client engagements, architecture audits, and white-label agency partnerships (**EN / FR**).
+
+[Email](mailto:ton-email@domaine.com) · [Portfolio](https://harivonjy-rica.pages.dev) · [LinkedIn](https://www.linkedin.com/in/ton-profil)
