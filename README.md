@@ -10,7 +10,8 @@
 
 Writing code is no longer the bottleneck **architecture, business alignment, and production reliability** are.
 
-I partner with **business owners, agencies, and engineering teams** as a Certified Zoho Consultant and Software Engineer based in Madagascar (`UTC+3`, full overlap with Europe & MEA). I combine deep business-system experience with agentic AI workflows and strict human review to ship durable software faster, without compromising data quality.
+I partner with **business owners, agencies, and engineering teams** as a Certified Zoho Consultant and Software Engineer based in Madagascar (`UTC+3`, full overlap with Europe & MEA). 
+I combine deep business-system experience with agentic AI workflows and strict human review to ship durable software faster, without compromising data quality.
 
 ### Core Foundations
 Technologies are tools, not the end goal but deep mastery matters when systems hit production edge cases. My daily craft is anchored in:
